@@ -18,7 +18,7 @@ return new class extends Migration
             $table->foreignId('vice_captain')->constrained('characters')->cascadeOnUpdate()->restrictOnDelete();
             $table->dateTime('made_at');
             $table->string('location');
-            $table->enum('status', ['Active', 'Inactive', 'Destroyed'])->default('Active');
+            $table->enum('status', ['Active', 'Inactive', 'Destroyed', 'Lost', 'Submerged', 'Under Repair'])->default('Active');
             $table->text('description')->nullable();
             $table->foreignId('created_by')->constrained('users')->cascadeOnUpdate()->restrictOnDelete();
             $table->foreignId('updated_by')->constrained('users')->cascadeOnUpdate()->restrictOnDelete();

@@ -17,7 +17,7 @@ return new class extends Migration
             $table->string('artist');
             $table->integer('year');
             $table->text('description')->nullable();
-            $table->enum('Stored', ['Destroyed', 'Broken', 'Lost', 'Equipped'])->default('Stored');
+            $table->enum('status', ['Stored', 'Destroyed', 'Broken', 'Lost', 'Equipped'])->default('Stored');
             $table->foreignId('created_by')->constrained('users')->cascadeOnUpdate()->restrictOnDelete();
             $table->foreignId('updated_by')->constrained('users')->cascadeOnUpdate()->restrictOnDelete();
             $table->foreignId('access_id')->constrained('access')->cascadeOnUpdate()->restrictOnDelete();

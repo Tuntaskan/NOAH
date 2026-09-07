@@ -16,8 +16,10 @@ return new class extends Migration
             $table->string('name');
             $table->string('species');
             $table->string('diet');
+            $table->string('habitat');
             $table->float('height', 10, 2);
             $table->float('weight', 10, 2);
+            $table->string('weaknesses');
             $table->text('description')->nullable();
             $table->foreignId('threats_id')->constrained('threats')->cascadeOnUpdate()->restrictOnDelete();
             $table->foreignId('created_by')->constrained('users')->cascadeOnUpdate()->restrictOnDelete();

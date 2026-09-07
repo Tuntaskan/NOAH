@@ -13,12 +13,12 @@ return new class extends Migration
     {
         Schema::create('rooms', function (Blueprint $table) {
             $table->id();
-            $table->string('name');
             $table->foreignId('ship_id')->constrained('ships')->cascadeOnUpdate()->restrictOnDelete();
             $table->string('name');
             $table->string('location');
             $table->string('facility');
-            $table->enum('status', ['Open', 'Close', 'Repair', 'Reserved', 'Replaced', 'Available', 'No Longer Available'])->default('Open');
+            $table->enum('status', ['Open', 'Close', 'Repair', 'Reserved', 'Replaced', 'Available', 'Permanently Closed'])->default('Open');
+            $table->enum('reservation', ['Reserved', 'Available', 'Cannot Be Reserved'])->default('Open');
             $table->string('image');
             $table->text('description');
             $table->foreignId('created_by')->constrained('users')->cascadeOnUpdate()->restrictOnDelete();
