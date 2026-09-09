@@ -18,8 +18,7 @@ return new class extends Migration
             $table->string('type');
             $table->text('description')->nullable();
             $table->foreignId('uploaded_by')->constrained('users')->cascadeOnUpdate()->restrictOnDelete();
-            $table->dateTime('created_at')->nullable();
-            $table->foreignId('access_id')->constrained('access')->cascadeOnUpdate()->restrictOnDelete();
+            $table->foreignId('accesses_id')->constrained('accesses')->cascadeOnUpdate()->restrictOnDelete();
             $table->timestamps();
         });
     }

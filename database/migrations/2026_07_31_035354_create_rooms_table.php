@@ -18,12 +18,12 @@ return new class extends Migration
             $table->string('location');
             $table->string('facility');
             $table->enum('status', ['Open', 'Close', 'Repair', 'Reserved', 'Replaced', 'Available', 'Permanently Closed'])->default('Open');
-            $table->enum('reservation', ['Reserved', 'Available', 'Cannot Be Reserved'])->default('Open');
+            $table->enum('reservation', ['Reserved', 'Available', 'Cannot Be Reserved'])->default('Reserved');
             $table->string('image');
             $table->text('description');
             $table->foreignId('created_by')->constrained('users')->cascadeOnUpdate()->restrictOnDelete();
             $table->foreignId('updated_by')->constrained('users')->cascadeOnUpdate()->restrictOnDelete();
-            $table->foreignId('access_id')->constrained('access')->cascadeOnUpdate()->restrictOnDelete();   
+            $table->foreignId('accesses_id')->constrained('accesses')->cascadeOnUpdate()->restrictOnDelete();   
             $table->timestamps();
         });
     }

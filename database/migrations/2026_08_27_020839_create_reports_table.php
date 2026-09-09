@@ -21,7 +21,7 @@ return new class extends Migration
             $table->text('description');
             $table->enum('status', ['Pending', 'Accepted', 'Rejected'])->default('Pending');
             $table->text('admin_note')->nullable();
-            $table->dateTime('created_at')->nullable();
+            
             $table->dateTime('reviewed_at')->nullable();
             $table->timestamps();
         });

@@ -24,7 +24,7 @@ return new class extends Migration
             $table->foreignId('threats_id')->constrained('threats')->cascadeOnUpdate()->restrictOnDelete();
             $table->foreignId('created_by')->constrained('users')->cascadeOnUpdate()->restrictOnDelete();
             $table->foreignId('updated_by')->constrained('users')->cascadeOnUpdate()->restrictOnDelete();
-            $table->foreignId('access_id')->constrained('access')->cascadeOnUpdate()->restrictOnDelete();
+            $table->foreignId('accesses_id')->constrained('accesses')->cascadeOnUpdate()->restrictOnDelete();
             $table->timestamps();
         });
     }
