@@ -20,10 +20,10 @@ return new class extends Migration
             $table->string('birth_place');
             $table->text('description')->nullable();
             $table->string('image')->nullable();
-            $table->foreignId('threats_id')->constrained('threats')->cascadeOnUpdate()->restrictOnDelete();
+            $table->foreignId('threat_id')->constrained('threats')->cascadeOnUpdate()->restrictOnDelete();
             $table->foreignId('created_by')->constrained('users')->cascadeOnUpdate()->restrictOnDelete();
             $table->foreignId('updated_by')->constrained('users')->cascadeOnUpdate()->restrictOnDelete();
-            $table->foreignId('accesses_id')->constrained('accesses')->cascadeOnUpdate()->restrictOnDelete();
+            $table->foreignId('access_id')->constrained('accesses')->cascadeOnUpdate()->restrictOnDelete();
             $table->timestamps();
         });
     }

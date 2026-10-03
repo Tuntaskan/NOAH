@@ -54,15 +54,12 @@ class User extends Authenticatable
         return $this->hasMany(Character::class,'updated_by');
     }
 
-    public function 
-
     /**
      * The attributes that should be cast.
      *
      * @var array<string, string>
      */
     protected $casts = [
-        'email_verified_at' => 'datetime',
         'password' => 'hashed',
     ];
 }

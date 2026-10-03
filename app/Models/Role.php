@@ -10,28 +10,8 @@ class Role extends Model
     use HasFactory;
 
     protected $fillable = [
-        'nama',
-    ]
-
-    public function user()
-    {
-        return $this->hasMany(User::class);
-    }
-}
-<?php
-
-namespace App\Models;
-
-use Illuminate\Database\Eloquent\Factories\HasFactory;
-use Illuminate\Database\Eloquent\Model;
-
-class Role extends Model
-{
-    use HasFactory;
-
-    protected $fillable = [
-        'nama',
-    ]
+        'name',
+    ];
 
     public function user()
     {

@@ -25,7 +25,7 @@ class Report extends Model
     protected $casts = [
         'created_at' => 'datetime',
         'reviewed_at' => 'datetime',
-    ]
+    ];
 
     public function user()
     {

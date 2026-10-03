@@ -18,5 +18,10 @@ class BwHolder extends Model
         'created_by',
         'updated_by',
         'access_id',
-    ]
+    ];
+
+    public function BwPainting()
+    {
+        return $this->belongsTo(BwPainting::class);
+    }
 }

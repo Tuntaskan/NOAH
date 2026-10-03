@@ -10,7 +10,7 @@ class File extends Model
     use HasFactory;
 
     protected $fillable = [
-        'name',
+        'title',
         'path',
         'type',
         'description',
@@ -59,6 +59,6 @@ class File extends Model
 
     public function bwFiles()
     {
-        return $this->hasMany(BWFile::class);
+        return $this->hasMany(BwFile::class);
     }
 }

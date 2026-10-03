@@ -20,7 +20,7 @@ class Character extends Model
         'image',
         'threat_id',
         'created_by',
-        'update_by',
+        'updated_by',
         'access_id',
     ];
 

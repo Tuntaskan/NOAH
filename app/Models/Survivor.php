@@ -22,7 +22,7 @@ class Survivor extends Model
 
     public function region()
     {
-        return $this->belongsTo(Region::class, 'location');
+        return $this->belongsTo(Region::class, 'region_id');
     }
     
     public function createdBy()

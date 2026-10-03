@@ -10,7 +10,9 @@ class BwFile extends Model
     use HasFactory;
 
     public function BwPainting()
-    [
-        return
-    ]
+    {
+        return $this->belongsTo(BwPainting::class);
+    }
 }
+
+

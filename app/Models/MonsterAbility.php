@@ -18,6 +18,11 @@ class MonsterAbility extends Model
         'access_id',
     ];
 
+    public function monster()
+    {
+        return $this->belongsTo(Monster::class, 'monster_id');
+    }
+
     public function access() {
         return $this->belongsTo(Access::class, 'access_id');
     }

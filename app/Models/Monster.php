@@ -24,6 +24,11 @@ class Monster extends Model
         'access_id',
     ];
 
+    public function monsterAbility()
+    {
+        return $this->hasMany(MonsterAbility::class, 'monster_id');
+    }
+
     public function threat()
     {
         return $this->belongsTo(Threat::class, 'threat_id');
