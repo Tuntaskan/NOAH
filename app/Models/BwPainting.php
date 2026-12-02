@@ -12,6 +12,8 @@ class BwPainting extends Model
 
     protected $fillable = [
         'name',
+        'artist',
+        'year',
         'description',
         'status',
         'created_by',
