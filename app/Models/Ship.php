@@ -44,11 +44,11 @@ class Ship extends Model
 
     public function captain()
     {
-        return $this->belongsTo(Character::class, 'name');
+        return $this->belongsTo(Character::class, 'captain');
     }
 
     public function viceCaptain()
     {
-        return $this->belongsTo(Character::class, 'name');
+        return $this->belongsTo(Character::class, 'vice_captain');
     }
 }

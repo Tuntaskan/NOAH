@@ -51,11 +51,11 @@ class Character extends Model
 
     public function captain()
     {
-        return $this->hasOne(Ship::class, 'captain', 'name');
+        return $this->hasOne(Ship::class, 'captain');
     }
 
     public function viceCaptain()
     {
-        return $this->hasOne(Ship::class, 'vice_captain', 'name');
+        return $this->hasOne(Ship::class, 'vice_captain');
     }
 }
