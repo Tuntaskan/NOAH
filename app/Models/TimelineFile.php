@@ -9,6 +9,11 @@ class TimelineFile extends Model
 {
     use HasFactory;
 
+    protected $fillable = [
+        'timeline_id',
+        'file_id',
+    ];
+
     public function Timeline()
     {
         return $this->belongsTo(Timeline::class);
