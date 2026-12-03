@@ -41,4 +41,14 @@ class Ship extends Model
     {
         return $this->hasMany(Room::class, 'ship_id');
     }
+
+    public function captain()
+    {
+        return $this->belongsTo(Character::class, 'name');
+    }
+
+    public function viceCaptain()
+    {
+        return $this->belongsTo(Character::class, 'name');
+    }
 }

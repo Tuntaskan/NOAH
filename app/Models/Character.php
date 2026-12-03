@@ -48,4 +48,14 @@ class Character extends Model
     {
         return $this->belongsTo(User::class, 'updated_by');
     }
+
+    public function captain()
+    {
+        return $this->hasOne(Ship::class, 'captain', 'name');
+    }
+
+    public function viceCaptain()
+    {
+        return $this->hasOne(Ship::class, 'vice_captain', 'name');
+    }
 }
