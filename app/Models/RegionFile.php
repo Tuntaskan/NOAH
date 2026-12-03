@@ -9,6 +9,11 @@ class RegionFile extends Model
 {
     use HasFactory;
 
+    protected $fillable = [
+        'region_id',
+        'file_id',
+    ];  
+
     public function Region() {
         return $this->belongsTo(Region::class);
     }

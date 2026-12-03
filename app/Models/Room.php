@@ -15,6 +15,7 @@ class Room extends Model
         'location',
         'facility',
         'status',
+        'reservation',
         'image',
         'description',
         'created_by',

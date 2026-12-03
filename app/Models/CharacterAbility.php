@@ -14,6 +14,7 @@ class CharacterAbility extends Model
         'name',
         'description',
         'created_by',
+        'updated_by',
         'access_id',
     ];
 

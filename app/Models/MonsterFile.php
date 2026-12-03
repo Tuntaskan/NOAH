@@ -9,6 +9,11 @@ class MonsterFile extends Model
 {
     use HasFactory;
 
+    protected $fillable = [
+        'monster_id',
+        'file_id',
+    ];
+
     public function monster()
     {
         return $this->belongsTo(Monster::class);

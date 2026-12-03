@@ -9,6 +9,11 @@ class ShipFile extends Model
 {
     use HasFactory;
 
+    protected $fillable = [
+        'ship_id',
+        'file_id',
+    ];
+
     public function Ship()
     {
         return $this->belongsTo(Ship::class);

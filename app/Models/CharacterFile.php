@@ -9,6 +9,11 @@ class CharacterFile extends Model
 {
     use HasFactory;
 
+    protected $fillable = [
+        'character_id',
+        'file_id',
+    ];
+
     public function character()
     {
         return $this->belongsTo(Character::class);
