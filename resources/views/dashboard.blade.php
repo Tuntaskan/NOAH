@@ -2,8 +2,8 @@
 
 @section('title', 'Dashboard')
 @section('container-class', 'wide')
-
-@section('content')
+<!-- 
+@section('content') -->
     <div class="card">
         <h1>Dashboard</h1>
 
