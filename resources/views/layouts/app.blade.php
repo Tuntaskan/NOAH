@@ -4,11 +4,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>NOAH</title>
+    @vite(['resources/css/app.css', 'resources/js/app.js'])
     <meta name="author" content="David Grzyb">
     <meta name="description" content="">
 
     <!-- Tailwind -->
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/tailwindcss/2.2.19/tailwind.min.css" rel="stylesheet">
     <style>
         @import url('https://fonts.googleapis.com/css?family=Karla:400,700&display=swap');
         .font-family-karla { font-family: karla; }
@@ -20,10 +20,10 @@
         .nav-item:hover { background: #1947ee; }
         .account-link:hover { background: #3d68ff; }
     </style>
-    <script src="//unpkg.com/alpinejs" defer></script>
 </head>
-<body class="bg-gray-100 font-family-karla flex">
+<body class="bg-gray-100 font-family-karla">
 
+    @include('layouts.navbar')
     @include('layouts.sidebar')
 
     <div class="relative w-full flex flex-col h-screen overflow-y-hidden">
@@ -98,7 +98,7 @@
         </header>
     
         <div class="w-full h-screen overflow-x-hidden border-t flex flex-col">
-            <main class="w-full flex-grow p-6">
+            <main class="w-full grow p-6">
                 <!-- <h1 class="text-3xl text-black pb-6">Blank Page</h1> -->
                 @yield('content')
             </main>
@@ -142,7 +142,7 @@
 
             <div class="">
                 <hr>
-                <p>Todos los derechos reservados © 2021 <b>MagtimusPro</b></p>
+                <p>NOAH Follower © 2026 <b></b></p>
             </div>
         </footer>
     </div>
