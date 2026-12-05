@@ -18,6 +18,18 @@ Route::get('/', function () {
     return view('dashboard');
 });
 
+Route::get('/welcome', function () {
+    return view('welcome');
+});
+
+Route::post('/welcome', function () {
+    return 'form succeed';
+});
+
+Route::get('/map', function () {
+    return view('map');
+});
+
 /*
 |--------------------------------------------------------------------------
 | Authentication (guests only)
