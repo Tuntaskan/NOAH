@@ -115,23 +115,23 @@
                     </div>
                 </div>
                 <div class="">
-                    <h2>Soluciones</h2>
-                    <a href="https://www.google.com">App Desarrollo</a>
-                    <a href="#">App Marketing</a>
-                    <a href="#">IOS Desarrollo</a>
-                    <a href="#">Android Desarrollo</a>
+                    <h2>...</h2>
+                    <a href="#">...</a>
+                    <a href="#">...</a>
+                    <a href="#">...</a>
+                    <a href="#">...</a>
                 </div>
 
                 <div class="">
-                    <h2>Compañia</h2>
-                    <a href="#">Acerca de</a>
-                    <a href="#">Trabajos</a>
-                    <a href="#">Procesos</a>
-                    <a href="#">Servicios</a>              
+                    <h2>...</h2>
+                    <a href="#">...</a>
+                    <a href="#">...</a>
+                    <a href="#">...</a>
+                    <a href="#">...</a>              
                 </div>
 
                 <div class="">
-                    <h2>Redes Sociales</h2>
+                    <h2>Social Media</h2>
                     <a href="#"> <i class=""></i> Facebook</a>
                     <a href="#"><i class=""></i> Twitter</a>
                     <a href="#"><i class=""></i> Linkedin</a>
@@ -142,7 +142,7 @@
 
             <div class="">
                 <hr>
-                <p>NOAH Follower © 2026 <b></b></p>
+                <p>NOAH Arc © 2026 <b></b></p>
             </div>
         </footer>
     </div>
