@@ -30,6 +30,10 @@ Route::get('/map', function () {
     return view('map');
 });
 
+Route::get('/component', function () {
+    return view('component');
+});
+
 /*
 |--------------------------------------------------------------------------
 | Authentication (guests only)

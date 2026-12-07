@@ -24,7 +24,6 @@
 <body class="bg-gray-100 font-family-karla">
 
     @include('layouts.navbar')
-    @include('layouts.sidebar')
 
     <div class="relative w-full flex flex-col h-screen overflow-y-hidden">
         <!-- Desktop Header -->
