@@ -1,2 +1,9 @@
 @import "tailwindcss";
 
+@theme {
+  --color-navy: #0F2540;
+  --color-ocean: #2F6DB0;
+  --color-skyblue: #5B9BD5;
+  --color-glow: #2ED9EE;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+}
