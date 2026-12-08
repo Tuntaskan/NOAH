@@ -19,7 +19,20 @@
         .active-nav-link { background: #1947ee; }
         .nav-item:hover { background: #1947ee; }
         .account-link:hover { background: #3d68ff; }
+        body { font-family: Arial, sans-serif; margin: 0; color: #222; }
+        header { background: #0F2540; color: #fff; padding: 20px; }
+        header h1 { font-size: 20px; margin: 0; }
+        header p { margin: 4px 0 0; color: #9fc3e8; }
+        .banner { background: #2F6DB0; color: #fff; padding: 40px 20px; font-size: 22px; }
+        section { padding: 20px; border-bottom: 1px solid #ddd; }
+        section h2 { color: #0F2540; }
+        .kartu { border: 1px solid #ccc; border-radius: 8px; padding: 12px; margin: 10px 0; }
+        .kartu small { color: #666; }
+        .kartu a { color: #2F6DB0; }
+        iframe { width: 100%; height: 300px; border: 0; }
     </style>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="//unpkg.com/alpinejs" defer></script>
 </head>
 <body class="bg-gray-100 font-family-karla">
 

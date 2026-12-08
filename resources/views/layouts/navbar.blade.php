@@ -23,7 +23,7 @@
                 <!-- <i class="fas fa-align-left mr-3"></i> -->
                 Component Check
             </a>
-            <a href="data" class="flex items-center text-white opacity-75 hover:opacity-100 px-4 py-2 rounded-lg nav-item {{ Request::is('tabbed') ? 'active-nav-link opacity-100' : '' }}">
+            <a href="data" class="flex items-center text-white opacity-75 hover:opacity-100 px-4 py-2 rounded-lg nav-item {{ Request::is('data') ? 'active-nav-link opacity-100' : '' }}">
                 <!-- <i class="fas fa-tablet-alt mr-3"></i> -->
                 Data
             </a>
