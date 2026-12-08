@@ -4,6 +4,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>NOAH</title>
+    <script>
+        if (localStorage.getItem('noah-theme') === 'dark') {
+            document.documentElement.classList.add('dark');
+        }
+    </script>
     @vite(['resources/css/app.css', 'resources/js/app.js'])
     <meta name="author" content="David Grzyb">
     <meta name="description" content="">
@@ -31,10 +36,9 @@
         .kartu a { color: #2F6DB0; }
         iframe { width: 100%; height: 300px; border: 0; }
     </style>
-    <script src="https://cdn.tailwindcss.com"></script>
     <script src="//unpkg.com/alpinejs" defer></script>
 </head>
-<body class="bg-gray-100 font-family-karla">
+<body class="bg-gray-100 dark:bg-gray-900">
 
     @include('layouts.navbar')
 
@@ -115,9 +119,9 @@
                 @yield('content')
             </main>
         
-            <div class="flex items-end w-full min-h-screen bg-white">
+            <div class="flex items-end w-full min-h-screen">
 
-                <footer class="w-full text-gray-700 bg-gray-100 body-font">
+                <footer class="w-full text-gray-700 body-font">
                     <div class="container flex flex-col flex-wrap px-5 py-24 mx-auto md:items-center lg:items-start md:flex-row md:flex-no-wrap">
                         <div class="flex-shrink-0 w-64 mx-auto text-center md:mx-0 md:text-left">
                             <a class="flex items-center justify-center font-medium text-gray-900 title-font md:justify-start">
@@ -199,7 +203,7 @@
                             </div>
                         </div>
                     </div>
-                    <div class="bg-gray-300">
+                    <div class="">
                         <div class="container px-5 py-4 mx-auto">
                             <p class="text-sm text-gray-700 capitalize xl:text-center">© 2020 All rights reserved </p>
                         </div>

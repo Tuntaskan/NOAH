@@ -32,8 +32,14 @@
                 Calendar
             </a>
         </div>
-        <div class="flex-1 item-center">
-            <a href="#" class="text-white text-2xl font-semibold uppercase hover:text-gray-300 px-4 py-6 pl-6">
+        <div class="flex flex-1 item-center justify-end gap-1">
+            <a class="flex items-center">
+                <button type="button" aria-label="Ganti tema gelap / terang" onclick="var d=document.documentElement; d.classList.toggle('dark'); localStorage.setItem('noah-theme', d.classList.contains('dark') ? 'dark' : 'light');" class="flex items-center justify-center w-10 h-10 rounded-lg text-white hover:bg-white/10 focus:outline-none">
+                    <span class="dark:hidden text-lg">&#127769;</span>
+                    <span class="hidden dark:block text-lg">&#9728;&#65039;</span>
+                </button>
+            </a>    
+            <a href="#" class="text-white flex items-center text-2xl font-semibold uppercase hover:text-gray-300 px-4 py-6 pl-6">
                 Superadmin
             </a>
         </div>
