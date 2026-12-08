@@ -121,7 +121,7 @@
         
             <div class="flex items-end w-full min-h-screen">
 
-                <footer class="w-full text-gray-700 body-font">
+                <footer class="w-full text-gray-500 hover:text-gray-900 dark:hover:text-white dark:text-gray-400 body-font">
                     <div class="container flex flex-col flex-wrap px-5 py-24 mx-auto md:items-center lg:items-start md:flex-row md:flex-no-wrap">
                         <div class="flex-shrink-0 w-64 mx-auto text-center md:mx-0 md:text-left">
                             <a class="flex items-center justify-center font-medium text-gray-900 title-font md:justify-start">
@@ -145,59 +145,59 @@
                         </div>
                         <div class="flex flex-wrap flex-grow mt-10 -mb-10 text-center md:pl-20 md:mt-0 md:text-left">
                             <div class="w-full px-4 lg:w-1/4 md:w-1/2">
-                                <h2 class="mb-3 text-sm font-medium tracking-widest text-gray-900 uppercase title-font">About</h2>
+                                <h2 class="mb-3 text-sm font-medium tracking-widest text-gray-900  dark:text-gray-400 uppercase title-font">About</h2>
                                 <nav class="mb-10 list-none">
                                     <li class="mt-3">
-                                        <a class="text-gray-500 cursor-pointer hover:text-gray-900">Company</a>
+                                        <a class="text-gray-500 cursor-pointer hover:text-gray-900 hover:dark:text-gray-300">Company</a>
                                     </li>
                                     <li class="mt-3">
-                                        <a class="text-gray-500 cursor-pointer hover:text-gray-900">Careers</a>
+                                        <a class="text-gray-500 cursor-pointer hover:text-gray-900 hover:dark:text-gray-300">Careers</a>
                                     </li>
                                     <li class="mt-3">
-                                        <a class="text-gray-500 cursor-pointer hover:text-gray-900">Blog</a>
+                                        <a class="text-gray-500 cursor-pointer hover:text-gray-900 hover:dark:text-gray-300">Blog</a>
                                     </li>
                                 </nav>
                             </div>
                             <div class="w-full px-4 lg:w-1/4 md:w-1/2">
-                                <h2 class="mb-3 text-sm font-medium tracking-widest text-gray-900 uppercase title-font">Support</h2>
+                                <h2 class="mb-3 text-sm font-medium tracking-widest text-gray-900  dark:text-gray-400 uppercase title-font">Support</h2>
                                 <nav class="mb-10 list-none">
                                     <li class="mt-3">
-                                        <a class="text-gray-500 cursor-pointer hover:text-gray-900">Contact Support</a>
+                                        <a class="text-gray-500 cursor-pointer hover:text-gray-900 hover:dark:text-gray-300">Contact Support</a>
                                     </li>
                                     <li class="mt-3">
-                                        <a class="text-gray-500 cursor-pointer hover:text-gray-900">Help Resources</a>
+                                        <a class="text-gray-500 cursor-pointer hover:text-gray-900 hover:dark:text-gray-300">Help Resources</a>
                                     </li>
                                     <li class="mt-3">
-                                        <a class="text-gray-500 cursor-pointer hover:text-gray-900">Release Updates</a>
+                                        <a class="text-gray-500 cursor-pointer hover:text-gray-900 hover:dark:text-gray-300">Release Updates</a>
                                     </li>
                                 </nav>
                             </div>
                             <div class="w-full px-4 lg:w-1/4 md:w-1/2">
-                                <h2 class="mb-3 text-sm font-medium tracking-widest text-gray-900 uppercase title-font">Platform
+                                <h2 class="mb-3 text-sm font-medium tracking-widest text-gray-900  dark:text-gray-400 uppercase title-font">Platform
                                 </h2>
                                 <nav class="mb-10 list-none">
                                     <li class="mt-3">
-                                        <a class="text-gray-500 cursor-pointer hover:text-gray-900">Terms &amp; Privacy</a>
+                                        <a class="text-gray-500 cursor-pointer hover:text-gray-900 hover:dark:text-gray-300">Terms &amp; Privacy</a>
                                     </li>
                                     <li class="mt-3">
-                                        <a class="text-gray-500 cursor-pointer hover:text-gray-900">Pricing</a>
+                                        <a class="text-gray-500 cursor-pointer hover:text-gray-900 hover:dark:text-gray-300">Pricing</a>
                                     </li>
                                     <li class="mt-3">
-                                        <a class="text-gray-500 cursor-pointer hover:text-gray-900">FAQ</a>
+                                        <a class="text-gray-500 cursor-pointer hover:text-gray-900 hover:dark:text-gray-300">FAQ</a>
                                     </li>
                                 </nav>
                             </div>
                             <div class="w-full px-4 lg:w-1/4 md:w-1/2">
-                                <h2 class="mb-3 text-sm font-medium tracking-widest text-gray-900 uppercase title-font">Contact</h2>
+                                <h2 class="mb-3 text-sm font-medium tracking-widest text-gray-900  dark:text-gray-400 uppercase title-font">Contact</h2>
                                 <nav class="mb-10 list-none">
                                     <li class="mt-3">
-                                        <a class="text-gray-500 cursor-pointer hover:text-gray-900">Send a Message</a>
+                                        <a class="text-gray-500 cursor-pointer hover:text-gray-900 hover:dark:text-gray-300">Send a Message</a>
                                     </li>
                                     <li class="mt-3">
-                                        <a class="text-gray-500 cursor-pointer hover:text-gray-900">Request a Quote</a>
+                                        <a class="text-gray-500 cursor-pointer hover:text-gray-900 hover:dark:text-gray-300">Request a Quote</a>
                                     </li>
                                     <li class="mt-3">
-                                        <a class="text-gray-500 cursor-pointer hover:text-gray-900">+123-456-7890</a>
+                                        <a class="text-gray-500 cursor-pointer hover:text-gray-900 hover:dark:text-gray-300">+123-456-7890</a>
                                     </li>
                                 </nav>
                             </div>
@@ -205,7 +205,7 @@
                     </div>
                     <div class="">
                         <div class="container px-5 py-4 mx-auto">
-                            <p class="text-sm text-gray-700 capitalize xl:text-center">© 2020 All rights reserved </p>
+                            <p class="text-sm text-gray-700 dark:text-gray-400 capitalize xl:text-center">© 2020 All rights reserved </p>
                         </div>
                     </div>
                 </footer>

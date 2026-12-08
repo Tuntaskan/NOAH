@@ -32,7 +32,7 @@
                 Calendar
             </a>
         </div>
-        <div class="flex flex-1 item-center justify-end gap-1">
+        <div class="flex flex-1 item-center justify-end ">
             <a class="flex items-center">
                 <button type="button" aria-label="Ganti tema gelap / terang" onclick="var d=document.documentElement; d.classList.toggle('dark'); localStorage.setItem('noah-theme', d.classList.contains('dark') ? 'dark' : 'light');" class="flex items-center justify-center w-10 h-10 rounded-lg text-white hover:bg-white/10 focus:outline-none">
                     <span class="dark:hidden text-lg">&#127769;</span>
