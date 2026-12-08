@@ -64,6 +64,10 @@ Route::get('/data', function () {
     return view('data', compact('karakters', 'beritas', 'pengumumans', 'banners'));
 });
 
+Route::get('/landing', function () {
+    return view('landing');
+});
+
 /*
 |--------------------------------------------------------------------------
 | Authentication (guests only)
