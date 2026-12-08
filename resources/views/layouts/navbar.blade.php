@@ -1,34 +1,41 @@
-<aside class="w-full bg-sidebar shadow-xl hidden sm:block">
-    <nav class="flex items-center text-white text-base font-semibold">
-            <a href="#" class="text-white text-3xl font-semibold uppercase hover:text-gray-300 px-4 py-6 pl-6">
+<aside class="w-full bg-sidebar shadow-xl sticky top-0 z-50 hidden sm:block">
+    <nav class="flex items-center gap-1 text-white text-base font-semibold">
+        <div class="flex flex-1 items-center">
+            <a href="#" class="text-white text-2xl font-semibold uppercase hover:text-gray-300 px-4 py-6 pl-6">
                 <i class="fas fa-tachometer-alt mr-3"></i>
                 Superadmin
             </a>
-            <div class="flex text-white text-base font-semibold">
-                <a href="dashboard" class="flex items-center text-white opacity-75 hover:opacity-100 px-4 py-6 pl-6 rounded nav-item {{ Request::is('dashboard') ? 'active-nav-link opacity-100' : '' }}">
-                    <!-- <i class="fas fa-tachometer-alt mr-3"></i> -->
-                    Dashboard
-                </a>
-                <a href="welcome" class="flex items-center text-white opacity-75 hover:opacity-100 px-4 py-6 pl-6 rounded nav-item {{ Request::is('welcome') ? 'active-nav-link opacity-100' : '' }}">
-                    <!-- <i class="fas fa-sticky-note mr-3"></i> -->
-                    Welcome
-                </a>
-                <a href="map" class="flex items-center text-white opacity-75 hover:opacity-100 px-4 py-6 pl-6 rounded nav-item {{ Request::is('map') ? 'active' : '' }}">
-                    <!-- <i class="fas fa-table mr-3"></i> -->
-                    Map
-                </a>
-                <a href="component" class="flex items-center text-white opacity-75 hover:opacity-100 px-4 py-6 pl-6 rounded nav-item {{ Request::is('component') ? 'active-nav-link opacity-100' : '' }}">
-                    <!-- <i class="fas fa-align-left mr-3"></i> -->
-                    Component Check
-                </a>
-                <a href="tabbed" class="flex items-center text-white opacity-75 hover:opacity-100 px-4 py-6 pl-6 rounded nav-item {{ Request::is('tabbed') ? 'active-nav-link opacity-100' : '' }}">
-                    <!-- <i class="fas fa-tablet-alt mr-3"></i> -->
-                    Tabbed Content
-                </a>
-                <a href="calendar" class="flex items-center text-white opacity-75 hover:opacity-100 px-4 py-6 pl-6 rounded nav-item {{ Request::is('calendar') ? 'active-nav-link opacity-100' : '' }}">
-                    <!-- <i class="fas fa-calendar mr-3"></i> -->
-                    Calendar
-                </a>
-            </div>
-        </nav>
-    </aside>
+        </div>
+        <div class="flex item-center justify-center gap-1 text-white text-base font-semibold">
+            <a href="dashboard" class="flex items-center text-white opacity-75 hover:opacity-100 px-4 py-2 rounded-lg nav-item {{ Request::is('dashboard') ? 'active-nav-link opacity-100' : '' }}">
+                <!-- <i class="fas fa-tachometer-alt mr-3"></i> -->
+                Dashboard
+            </a>
+            <a href="welcome" class="flex items-center text-white opacity-75 hover:opacity-100 px-4 py-2 rounded-lg nav-item {{ Request::is('welcome') ? 'active-nav-link opacity-100' : '' }}">
+                <!-- <i class="fas fa-sticky-note mr-3"></i> -->
+                Welcome
+            </a>
+            <a href="map" class="flex items-center text-white opacity-75 hover:opacity-100 px-4 py-2 rounded-lg nav-item {{ Request::is('map') ? 'active-nav-link opacity-100' : '' }}">
+                <!-- <i class="fas fa-table mr-3"></i> -->
+                Map
+            </a>
+            <a href="component" class="flex items-center text-white opacity-75 hover:opacity-100 px-4 py-2 rounded-lg nav-item {{ Request::is('component') ? 'active-nav-link opacity-100' : '' }}">
+                <!-- <i class="fas fa-align-left mr-3"></i> -->
+                Component Check
+            </a>
+            <a href="data" class="flex items-center text-white opacity-75 hover:opacity-100 px-4 py-2 rounded-lg nav-item {{ Request::is('tabbed') ? 'active-nav-link opacity-100' : '' }}">
+                <!-- <i class="fas fa-tablet-alt mr-3"></i> -->
+                Data
+            </a>
+            <a href="calendar" class="flex items-center text-white opacity-75 hover:opacity-100 px-4 py-2 rounded-lg nav-item {{ Request::is('calendar') ? 'active-nav-link opacity-100' : '' }}">
+                <!-- <i class="fas fa-calendar mr-3"></i> -->
+                Calendar
+            </a>
+        </div>
+        <div class="flex-1 item-center">
+            <a href="#" class="text-white text-2xl font-semibold uppercase hover:text-gray-300 px-4 py-6 pl-6">
+                Superadmin
+            </a>
+        </div>
+    </nav>
+</aside>

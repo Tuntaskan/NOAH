@@ -34,6 +34,61 @@ Route::get('/component', function () {
     return view('component');
 });
 
+Route::get('/data', function () {
+    $karakters = [
+        ['nama' => 'Haitaraku', 'deskripsi' => 'Anggota Kelompok BAJOU.', 'url' => 'https://simbg.jakarta.go.id'],
+    ];
+    $beritas = [
+        ['tanggal' => 'Senin, 30 November 2026', 'judul' => 'Tim Ilmuwan BAJOU Berhasil Membawa Tiga Lukisan Kuno'],
+        ['tanggal' => 'Senin, 30 November 2026', 'judul' => 'Putra Mahkota Orca Tidak Menjawab Pertanyaan Wartawan Mengenai Mata-Mata Kenn-An'],
+        ['tanggal' => 'Kamis, 26 November 2026', 'judul' => 'Tuduhan Lukisan Kuno Palsu Membuat Geram Para Putra Putri Mahkota'],
+    ];
+    $pengumumans = [
+        ['tanggal' => '07 Des 2026, 10:00 WIB', 'judul' => 'Tim Penjuru Pertama Memulai Ekspedisi Lukisan Bintang Laut Pada Hari Ini'],
+        ['tanggal' => '07 Des 2026, 09:00 WIB', 'judul' => 'Pembukaan Ruangan Kerja Baru Di Bahtera NOAH'],
+        ['tanggal' => '03 Des 2026, 09:00 WIB', 'judul' => 'Pendaftaran Ekspedisi Lukisan Bintang Laut Telah Dibuka'],
+    ];
+
+    $banners = [
+        [
+            'judul'  => 'penyu laut',
+            'alt'    => 'penyu laut berenang',
+            'gambar' => 'https://images.unsplash.com/photo-1437622368342-7a3d73a34c8f?w=1563&h=647&fit=crop&q=80',
+        ],
+        [
+            'judul'  => 'hiu',
+            'alt'    => 'hiu berenang di laut',
+            'gambar' => 'https://images.unsplash.com/photo-1560275619-4662e36fa65c?w=1563&h=647&fit=crop&q=80',
+        ],
+        [
+            'judul'  => 'ubur-ubur',
+            'alt'    => 'ubur-ubur di laut',
+            'gambar' => 'https://images.unsplash.com/photo-1582967788606-a171c1080cb0?w=1563&h=647&fit=crop&q=80',
+        ],
+        [
+            'judul'  => 'ombak lautan',
+            'alt'    => 'ombak besar di lautan',
+            'gambar' => 'https://images.unsplash.com/photo-1439405326854-014607f694d7?w=1563&h=647&fit=crop&q=80',
+        ],
+        [
+            'judul'  => 'snorkeling terumbu karang',
+            'alt'    => 'snorkeling di terumbu karang',
+            'gambar' => 'https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=1563&h=647&fit=crop&q=80',
+        ],
+        [
+            'judul'  => 'terumbu karang',
+            'alt'    => 'terumbu karang bawah laut',
+            'gambar' => 'https://images.unsplash.com/photo-1505118380757-91f5f5632de0?w=1563&h=647&fit=crop&q=80',
+        ],
+        [
+            'judul'  => 'lautan biru',
+            'alt'    => 'lautan biru dari atas',
+            'gambar' => 'https://images.unsplash.com/photo-1559825481-12a05cc00344?w=1563&h=647&fit=crop&q=80',
+        ],
+    ];
+    return view('data', compact('karakters', 'beritas', 'pengumumans', 'banners'));
+});
+
 /*
 |--------------------------------------------------------------------------
 | Authentication (guests only)
