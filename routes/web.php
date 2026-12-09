@@ -15,7 +15,7 @@ use Illuminate\Support\Facades\Route;
 */
 
 Route::get('/', function () {
-    return view('dashboard');
+    return view('landing');
 });
 
 Route::get('/welcome', function () {
@@ -61,11 +61,16 @@ Route::get('/data', function () {
         ['judul' => 'terumbu karang', 'alt' => 'terumbu karang bawah laut', 'gambar' => 'https://images.unsplash.com/photo-1505118380757-91f5f5632de0?w=1563&h=647&fit=crop&q=80'],
         ['judul' => 'lautan biru', 'alt' => 'lautan biru dari atas', 'gambar' => 'https://images.unsplash.com/photo-1559825481-12a05cc00344?w=1563&h=647&fit=crop&q=80'],
     ];
-    return view('data', compact('karakters', 'beritas', 'pengumumans', 'banners'));
+    $galeris = [
+        ['gambar' => 'https://images.unsplash.com/photo-1437622368342-7a3d73a34c8f?w=600&h=400&fit=crop', 'keterangan' => 'Penyu laut di perairan dalam'],
+        ['gambar' => 'https://images.unsplash.com/photo-1560275619-4662e36fa65c?w=600&h=400&fit=crop', 'keterangan' => 'Hiu paus melintas'],
+        ['gambar' => 'https://images.unsplash.com/photo-1544552866-d3ed42536cfd?w=600&h=400&fit=crop', 'keterangan' => 'Snorkeling di terumbu karang'],
+    ];
+    return view('data', compact('karakters', 'beritas', 'pengumumans', 'banners', 'galeris'));
 });
 
-Route::get('/landing', function () {
-    return view('landing');
+Route::get('/beranda', function () {
+    return view('beranda');
 });
 
 /*

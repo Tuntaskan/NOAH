@@ -41,17 +41,44 @@
     </section>
 
     <section>
-        <h2>Pengumuman</h2>
-        @foreach ($pengumumans as $pengumuman)
-            <div class="kartu">
-                <small>{{ $pengumuman['tanggal'] }}</small>
-                <p><strong>{{ $pengumuman['judul'] }}</strong></p>
-            </div>
-        @endforeach
+            <h2>Pengumuman</h2>
+            @foreach ($pengumumans as $pengumuman)
+                <div class="kartu">
+                    <small>{{ $pengumuman['tanggal'] }}</small>
+                    <p><strong>{{ $pengumuman['judul'] }}</strong></p>
+                </div>
+            @endforeach
     </section>
 
-    {{-- Persis pola carousel beranda DCKTRP, tapi 7 slide-nya
-         tidak ditulis manual — satu template diulang pakai @foreach. --}}
+    <section>
+        <h2>Galeri</h2>
+        <div class="max-w-sm p-4 m-10 mx-auto border border-gray-300 rounded-md shadow max-h-md">
+            <div class="flex space-x-4 animate-pulse">
+                <div class="flex-1 py-1 space-y-4">
+                    <div class="w-full h-40 bg-gray-400 rounded"></div>
+                    <div class="space-y-2">
+                        <div class="h-4 bg-gray-400 rounded"></div>
+                        <div class="w-5/6 h-4 bg-gray-400 rounded"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px;">
+            @foreach ($galeris as $galeri)
+                <figure>
+                    <img src="{{ $galeri['gambar'] }}" alt="{{ $galeri['keterangan'] }}" style="width: 100%; border-radius: 8px;">
+                    <figcaption><small>{{ $galeri['keterangan'] }}</small></figcaption>
+                </figure>
+            @endforeach
+        </div>
+        <p><a href="#">Lihat Galeri</a></p>
+    </section>
+
+    <section>
+        <h2>Galeri Video</h2>
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/VIDEO_ID" title="Video NOAH" frameborder="0" allowfullscreen></iframe>
+        <p><small>Ganti <code>VIDEO_ID</code> di atas dengan ID video YouTube yang kamu pilih (bagian setelah <code>watch?v=</code> di alamat video itu).</small></p>
+    </section>
 
     <section>
         <h2>Our Location</h2>
