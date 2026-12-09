@@ -7,5 +7,40 @@
   --color-ocean: #2F6DB0;
   --color-skyblue: #5B9BD5;
   --color-glow: #2ED9EE;
+  --color-gray: #F3F4F6;
+  --color-white: #FFFFFF;
   --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
 }
+
+@layer base {
+  body { @apply bg-gray-100 text-gray-900 dark:bg-gray-900 dark:text-white; }
+}
+
+@layer components {
+  .card { @apply border rounded-lg p-3 my-2 dark:border-gray-700; }
+  .banner { @apply bg-ocean text-white px-5 py-10 text-2xl; }
+  .bg-sidebar { @apply bg-ocean dark:bg-navy; }
+  .heading-2 { @apply mb-4 text-3xl font-extrabold tracking-tight text-gray-900 dark:text-white; }
+}
+
+/* <style>
+        @import url('https://fonts.googleapis.com/css?family=Karla:400,700&display=swap');
+        .font-family-karla { font-family: karla; }
+        .bg-sidebar { background: #3d68ff; }
+        .cta-btn { color: #3d68ff; }
+        .upgrade-btn { background: #1947ee; }
+        .upgrade-btn:hover { background: #0038fd; }
+        .active-nav-link { background: #1947ee; }
+        .nav-item:hover { background: #1947ee; }
+        .account-link:hover { background: #3d68ff; }
+        body { font-family: Arial, sans-serif; margin: 0; color: #222; }
+        header { background: #0F2540; color: #fff; padding: 20px; }
+        header h1 { font-size: 20px; margin: 0; }
+        header p { margin: 4px 0 0; color: #9fc3e8; }
+        .banner { background: #2F6DB0; color: #fff; padding: 40px 20px; font-size: 22px; }
+        section { padding: 20px; border-bottom: 1px solid #ddd; }
+        .kartu { border: 1px solid #ccc; border-radius: 8px; padding: 12px; margin: 10px 0; }
+        .kartu small { color: #666; }
+        .kartu a { color: #2F6DB0; }
+        iframe { width: 100%; height: 300px; border: 0; }
+    </style> */

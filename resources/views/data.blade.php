@@ -52,7 +52,7 @@
 
     <section>
         <h2>Galeri</h2>
-        <div class="max-w-sm p-4 m-10 mx-auto border border-gray-300 rounded-md shadow max-h-md">
+        <!-- <div class="max-w-sm p-4 m-10 mx-auto border border-gray-300 rounded-md shadow max-h-md">
             <div class="flex space-x-4 animate-pulse">
                 <div class="flex-1 py-1 space-y-4">
                     <div class="w-full h-40 bg-gray-400 rounded"></div>
@@ -62,7 +62,7 @@
                     </div>
                 </div>
             </div>
-        </div>
+        </div> -->
         <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px;">
             @foreach ($galeris as $galeri)
                 <figure>
