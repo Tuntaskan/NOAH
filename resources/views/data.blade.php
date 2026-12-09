@@ -2,24 +2,36 @@
 
 @section('content')
 
-    <header>
-        <h1>NOAH</h1>
-        <p>Dashboard Data</p>
-    </header>
-
-    <div class="banner">Banner: Welcome To NOAH Ark
-        @include('partials.carousel', ['banners' => $banners])
-    </div>
+    <section>
+        <header>
+            <h1>NOAH</h1>
+            <p>Dashboard Data</p>
+        </header>
+            @include('partials.carousel', ['banners' => $banners])
+    </section>
 
     <section>
         <h2>karakter</h2>
-        @foreach ($karakters as $karakter)
-            <div class="card">
-                <strong>{{ $karakter['nama'] }}</strong>
-                <p>{{ $karakter['deskripsi'] }}</p>
-                <a href="{{ $karakter['url'] }}" target="_blank">Kunjungi</a>
+        <div class="gerid">
+            @foreach ($karakters as $karakter)
+            <div class="charactercard">
+                <img class="h-56 rounded-t-lg" alt="article image"
+                    src="">
+                <div class="teks">
+                    <span><strong>{{ $karakter['nama'] }}</strong></span>
+                </div>
+                <div>
+                    <div class="tekskecil">
+                        <small>{{ $karakter['jabatan'] }}</small>
+                    </div>
+                    <div class="deskripsi"><p>{{ $karakter['deskripsi'] }}</p></div>
+                </div>
+                <div class="px-6 pb-4">
+                    <a href="{{ $karakter['url'] }}" target="_blank" class="detail">Kunjungi</a>
+                </div>
             </div>
-        @endforeach
+            @endforeach
+        </div>
     </section>
 
     <section>

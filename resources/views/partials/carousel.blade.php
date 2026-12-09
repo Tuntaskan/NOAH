@@ -1,4 +1,4 @@
-<section aria-label="Banner" aria-roledescription="carousel" x-data="{
+<section class="banner" aria-label="Banner" aria-roledescription="carousel" x-data="{
         activeSlide: 1,
         totalSlides: {{ count($banners) }},
         autoplayInterval: 5000,
