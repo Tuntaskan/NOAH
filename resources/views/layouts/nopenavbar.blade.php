@@ -138,3 +138,24 @@
                         </div>
                     </div>
                 </footer>
+
+<!-- /* <style>
+        
+        .bg-sidebar { background: #3d68ff; }
+        .cta-btn { color: #3d68ff; }
+        .upgrade-btn { background: #1947ee; }
+        .upgrade-btn:hover { background: #0038fd; }
+        .active-nav-link { background: #1947ee; }
+        .nav-item:hover { background: #1947ee; }
+        .account-link:hover { background: #3d68ff; }
+        body { font-family: Arial, sans-serif; margin: 0; color: #222; }
+        header { background: #0F2540; color: #fff; padding: 20px; }
+        header h1 { font-size: 20px; margin: 0; }
+        header p { margin: 4px 0 0; color: #9fc3e8; }
+        .banner { background: #2F6DB0; color: #fff; padding: 40px 20px; font-size: 22px; }
+        section { padding: 20px; border-bottom: 1px solid #ddd; }
+        .kartu { border: 1px solid #ccc; border-radius: 8px; padding: 12px; margin: 10px 0; }
+        .kartu small { color: #666; }
+        .kartu a { color: #2F6DB0; }
+        iframe { width: 100%; height: 300px; border: 0; }
+    </style> */ -->
