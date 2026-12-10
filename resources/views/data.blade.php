@@ -7,7 +7,7 @@
             <h1>NOAH</h1>
             <p>Dashboard Data</p>
         </header>
-            @include('partials.carousel', ['banners' => $banners])
+            @include('partials.carousel')
     </section>
 
     <section>
@@ -82,7 +82,6 @@
     <section>
         <h2>Galeri Video</h2>
         <iframe width="560" height="315" src="https://www.youtube.com/embed/9pjI2XkmoL0" title="Video NOAH" frameborder="0" allowfullscreen></iframe>
-        <p><small>Ganti <code>VIDEO_ID</code> di atas dengan ID video YouTube yang kamu pilih (bagian setelah <code>watch?v=</code> di alamat video itu).</small></p>
     </section>
 
     <section>

@@ -12,7 +12,6 @@
     }">
         <div class="relative overflow-hidden" style="aspect-ratio: 1563 / 647;">
 
-            {{-- SATU blok ini yang diulang 7 kali oleh @foreach --}}
             @foreach ($banners as $index => $banner)
                 <div x-cloak x-show="activeSlide === {{ $index + 1 }}" role="group" aria-roledescription="slide" aria-label="{{ $index + 1 }} dari {{ count($banners) }}" class="absolute inset-0">
                     <picture class="block h-full">
