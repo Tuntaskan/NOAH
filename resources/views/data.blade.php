@@ -15,8 +15,9 @@
         <div class="gerid">
             @foreach ($karakters as $karakter)
             <div class="charactercard">
-                <img class="h-56 rounded-t-lg" alt="article image"
-                    src="">
+                <img class="h-56 w-full rounded-t-lg object-cover"
+                    src="{{ !empty($karakter['gambar']) ? $karakter['gambar'] : 'https://images.unsplash.com/photo-1559825481-12a05cc00344?w=600&h=400&fit=crop' }}"
+                    alt="{{ $karakter['nama'] }}">
                 <div class="teks">
                     <span><strong>{{ $karakter['nama'] }}</strong></span>
                 </div>
@@ -80,13 +81,13 @@
 
     <section>
         <h2>Galeri Video</h2>
-        <iframe width="560" height="315" src="https://www.youtube.com/embed/VIDEO_ID" title="Video NOAH" frameborder="0" allowfullscreen></iframe>
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/9pjI2XkmoL0" title="Video NOAH" frameborder="0" allowfullscreen></iframe>
         <p><small>Ganti <code>VIDEO_ID</code> di atas dengan ID video YouTube yang kamu pilih (bagian setelah <code>watch?v=</code> di alamat video itu).</small></p>
     </section>
 
     <section>
         <h2>Our Location</h2>
-        <iframe src="https://www.google.com/maps?q=Dinas+Cipta+Karya+Tata+Ruang+dan+Pertanahan+DKI+Jakarta&output=embed" loading="lazy"></iframe>
+        <iframe src="https://www.google.com/maps?q=25,-71&output=embed" loading="lazy"></iframe>
         <!-- Kalau iframe kosong, ganti dengan cara resmi: buka Google Maps → cari kantor DCKTRP → Share → Embed a map → salin kodenya ke sini. -->
     </section>
 

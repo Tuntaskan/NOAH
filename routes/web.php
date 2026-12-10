@@ -34,10 +34,6 @@ Route::get('/component', function () {
     return view('component');
 });
 
-Route::get('/carousel', function () {
-    return view('carousel');
-});
-
 Route::get('/data', function () {
     $karakters = [
         ['nama' => 'Haitaraku', 'jabatan' => 'BAJOU Member.', 'deskripsi' => 'Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco.', 'url' => 'https://'],
@@ -74,8 +70,8 @@ Route::get('/data', function () {
     return view('data', compact('karakters', 'beritas', 'pengumumans', 'banners', 'galeris'));
 });
 
-Route::get('/beranda', function () {
-    return view('beranda');
+Route::get('/dashboard', function () {
+    return view('dashboard');
 });
 
 /*
@@ -99,9 +95,9 @@ Route::middleware('guest')->group(function () {
 Route::middleware('auth')->group(function () {
     Route::post('/logout', [AuthController::class, 'logout'])->name('logout');
 
-    Route::get('/dashboard', function () {
-        return view('dashboard');
-    })->name('dashboard');
+    // Route::get('/dashboard', function () {
+    //     return view('dashboard');
+    // })->name('dashboard');
 
     Route::get('/profile', [AuthController::class, 'showProfile'])->name('profile');
     Route::patch('/profile', [AuthController::class, 'updateProfile'])->name('profile.update');
