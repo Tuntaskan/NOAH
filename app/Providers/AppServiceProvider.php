@@ -45,6 +45,16 @@ View::composer('partials.carousel', function ($view) {
     ]);
 });
 
+view::composer('partials.karakter', function ($view) {
+    $view->with('karakters', [
+        ['nama' => 'Haitaraku', 'jabatan' => 'BAJOU Member.', 'deskripsi' => 'Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco.', 'url' => 'https://'],
+        ['nama' => 'FIELDMAKER', 'jabatan' => 'Dimensioner.', 'deskripsi' => 'Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco.', 'url' => 'https://'],
+        ['nama' => 'Emily Natshushi', 'jabatan' => 'Luck.', 'deskripsi' => 'Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco.', 'url' => 'https://'],
+        ['nama' => 'Finilux Santio', 'jabatan' => 'NOAH Ark Spy.', 'deskripsi' => 'Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco.', 'url' => 'https://'],
+        ['nama' => 'Elly Natshushi', 'jabatan' => 'NOAH Ark Socialize Maintenance.', 'deskripsi' => 'Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco.', 'url' => 'https://'],
+        ['nama' => '...', 'jabatan' => '....', 'deskripsi' => 'Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco.', 'url' => 'https://'],
+    ]);
+});
 
 class AppServiceProvider extends ServiceProvider
 {

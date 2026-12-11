@@ -35,14 +35,6 @@ Route::get('/component', function () {
 });
 
 Route::get('/data', function () {
-    $karakters = [
-        ['nama' => 'Haitaraku', 'jabatan' => 'BAJOU Member.', 'deskripsi' => 'Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco.', 'url' => 'https://'],
-        ['nama' => 'FIELDMAKER', 'jabatan' => 'Dimensioner.', 'deskripsi' => 'Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco.', 'url' => 'https://'],
-        ['nama' => 'Emily Natshushi', 'jabatan' => 'Luck.', 'deskripsi' => 'Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco.', 'url' => 'https://'],
-        ['nama' => 'Finilux Santio', 'jabatan' => 'NOAH Ark Spy.', 'deskripsi' => 'Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco.', 'url' => 'https://'],
-        ['nama' => 'Elly Natshushi', 'jabatan' => 'NOAH Ark Socialize Maintenance.', 'deskripsi' => 'Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco.', 'url' => 'https://'],
-        ['nama' => '...', 'jabatan' => '....', 'deskripsi' => 'Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco.', 'url' => 'https://'],
-    ];
     $beritas = [
         ['tanggal' => 'Senin, 30 November 2026', 'judul' => 'Tim Ilmuwan BAJOU Berhasil Membawa Tiga Lukisan Kuno'],
         ['tanggal' => 'Senin, 30 November 2026', 'judul' => 'Putra Mahkota Orca Tidak Menjawab Pertanyaan Wartawan Mengenai Mata-Mata Kenn-An'],
@@ -58,7 +50,7 @@ Route::get('/data', function () {
         ['gambar' => 'https://images.unsplash.com/photo-1560275619-4662e36fa65c?w=600&h=400&fit=crop', 'keterangan' => 'Hiu paus melintas'],
         ['gambar' => 'https://images.unsplash.com/photo-1544552866-d3ed42536cfd?w=600&h=400&fit=crop', 'keterangan' => 'Snorkeling di terumbu karang'],
     ];
-    return view('data', compact('karakters', 'beritas', 'pengumumans', 'galeris'));
+    return view('data', compact('beritas', 'pengumumans', 'galeris'));
 });
 
 Route::get('/dashboard', function () {
